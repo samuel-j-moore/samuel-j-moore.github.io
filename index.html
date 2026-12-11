@@ -33,8 +33,10 @@ nav .scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-lef
 nav .scroll a{flex:none;color:#fff;text-decoration:none;padding:8px 10px;border-radius:6px;font-size:14px;opacity:.88}
 nav .scroll a:hover,nav .scroll a:focus-visible{opacity:1;background:rgba(255,255,255,.14)}
 .hero{background:var(--co);color:#fff}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
-.hero h1{font-size:clamp(38px,6vw,64px);text-wrap:balance}
+.hero .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.hero h1{font-size:clamp(34px,4.4vw,56px);text-wrap:balance}
+@media(min-width:601px){.hero h1{white-space:nowrap}}
+@media(max-width:1180px){.hero .top{grid-template-columns:minmax(0,1fr)}.hero .links{justify-content:flex-start}}
 .id{display:flex;align-items:center;gap:clamp(16px,2.5vw,28px)}
 .me-photo{flex:none;width:clamp(176px,20vw,240px);height:auto;aspect-ratio:1;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#1a3a2c}
 .roles{margin:14px 0 0;font-size:17px;line-height:1.5;color:#d9e6dd}
