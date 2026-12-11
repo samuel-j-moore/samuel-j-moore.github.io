@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr Samuel J. Moore</title>
-<meta name="claude:search" content="A single-page academic website for a lecturer researching trustworthy AI. It covers research themes, selected publications, funding, supervision, patents, teaching, esteem and contact details. It opens with a cobalt band and a round portrait photo, in a clean, understated style. Also known as a personal academic homepage or faculty profile.">
+<meta name="claude:search" content="A single-page academic website for a lecturer researching trustworthy AI. It covers research themes, selected publications, supervision, patents, teaching, service, recognition and contact details. It opens with a deep green band and a round portrait photo, in a clean, understated style. Also known as a personal academic homepage or faculty profile.">
 <meta name="description" content="Dr Samuel J. Moore, Lecturer at Dundalk Institute of Technology. Research in trustworthy AI: reliability, anomaly detection, LLM evaluation, and the ethics and societal impact of AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE work: a calm, credible academic homepage read by panels, students and collaborators
-   IDEA an engineering datasheet for a researcher: exact panels, fine rules, one cobalt strip
+   IDEA an engineering datasheet for a researcher: exact panels, fine rules, one forest-green band
    PICTURE the portrait photo beside the name; no decorative graphics
-   COLOUR cobalt #1240e0 band, white, near-black ink, pale #eef2ff zones, one red-orange #ff5a36 accent for focus and author marks; night #0a0d18
+   COLOUR deep forest green #1f4a38 band (echoes the portrait), off-white #fbfaf7 ground, charcoal ink, pale sage zones, warm ochre #c4893b accent for focus and author marks; night #0f1512
    TYPE Space Grotesk 600 for names and headings, Inter for text
    LAYOUT laptop: photo, name and links across the band; sections as two-column panels. Phone: photo, name, links, then one column */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0c1020,#e8ecfa);--mut:light-dark(#4a5170,#a3abc8);--zone:light-dark(#eef2ff,#121831);--rule:light-dark(#d6ddf5,#252d4d);--co:#1240e0;--coi:light-dark(#1240e0,#7d9bff);--hot:#ff5a36}
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#0f1512);--ink:light-dark(#2a2d2c,#e6ebe7);--mut:light-dark(#5b615d,#a5b0a9);--zone:light-dark(#f1f3ee,#18211c);--rule:light-dark(#dfe4dc,#2a362f);--co:#1f4a38;--coi:light-dark(#1f5a42,#8fc8aa);--hot:#c4893b}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -36,8 +36,8 @@ nav .scroll a:hover,nav .scroll a:focus-visible{opacity:1;background:rgba(255,25
 .hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:end}
 .hero h1{font-size:clamp(38px,6vw,64px);text-wrap:balance}
 .id{display:flex;align-items:center;gap:clamp(16px,2.5vw,28px)}
-.me-photo{flex:none;width:clamp(96px,12vw,148px);height:auto;aspect-ratio:1;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#1a3a2c}
-.roles{margin:14px 0 0;font-size:17px;line-height:1.5;color:#dfe6ff}
+.me-photo{flex:none;width:clamp(176px,20vw,240px);height:auto;aspect-ratio:1;border-radius:50%;border:3px solid #fff;object-fit:cover;background:#1a3a2c}
+.roles{margin:14px 0 0;font-size:17px;line-height:1.5;color:#d9e6dd}
 .roles span{display:block}
 .links{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid rgba(255,255,255,.5);color:#fff;text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap}
@@ -82,14 +82,14 @@ dd{margin:0}
 footer{background:var(--co);color:#fff}
 footer h2{font-size:clamp(28px,3.4vw,40px)}
 footer .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
-footer p{color:#dfe6ff;margin:10px 0 0}
+footer p{color:#d9e6dd;margin:10px 0 0}
 footer .addr{font-size:15px;line-height:1.7}
 footer .addr a{color:#fff}
-footer small{display:block;margin-top:36px;color:#c9d4ff;font-size:13px}
+footer small{display:block;margin-top:36px;color:#c2d5c9;font-size:13px}
 :focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 @media(max-width:900px){.head{grid-template-columns:minmax(0,1fr)}.hero .top{grid-template-columns:minmax(0,1fr)}.links{justify-content:flex-start}}
 @media(max-width:700px){.strands,.grid2,footer .row{grid-template-columns:minmax(0,1fr)}nav b{display:none}nav .scroll{margin-left:0}}
-@media(max-width:600px){.id{flex-direction:column;align-items:flex-start}.hero .links{order:3}.pubs li{grid-template-columns:minmax(0,1fr);gap:2px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}}
+@media(max-width:600px){.id{flex-direction:column;align-items:flex-start}.me-photo{width:176px}.hero .links{order:3}.pubs li{grid-template-columns:minmax(0,1fr);gap:2px}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -97,7 +97,7 @@ footer small{display:block;margin-top:36px;color:#c9d4ff;font-size:13px}
 <nav aria-label="Sections"><div class="wrap">
   <b>Samuel J. Moore</b>
   <div class="scroll">
-    <a href="#research">Research</a><a href="#publications">Publications</a><a href="#funding">Funding</a><a href="#supervision">Supervision</a><a href="#patents">Patents</a><a href="#teaching">Teaching</a><a href="#esteem">Esteem</a><a href="#contact">Contact</a>
+    <a href="#research">Research</a><a href="#publications">Publications</a><a href="#supervision">Supervision</a><a href="#patents">Patents</a><a href="#teaching">Teaching</a><a href="#esteem">Service</a><a href="#contact">Contact</a>
   </div>
 </div></nav>
 
@@ -150,18 +150,13 @@ footer small{display:block;margin-top:36px;color:#c9d4ff;font-size:13px}
   </div>
 </div></section>
 
-<section class="band" id="funding"><div class="wrap head">
-  <div><h2>Research funding</h2><p class="note">Principal and co-investigator roles.</p></div>
-  <div class="grid2" id="grants"></div>
-</div></section>
-
 <section class="band" id="supervision"><div class="wrap head">
   <div><h2>Supervision</h2><p class="note">PhD students at Ulster University, as second supervisor, plus 1 to 2 MSc dissertations a year at Ulster and DkIT since 2023.</p></div>
   <div class="scrollx"><table class="stack"><thead><tr><th>Student</th><th>Thesis</th><th>Status</th></tr></thead><tbody id="phd"></tbody></table></div>
 </div></section>
 
 <section class="band" id="patents"><div class="wrap head">
-  <div><h2>Patents</h2><p class="note">Granted US patents, assigned to British Telecommunications plc, from PhD research with BT Ireland Innovation Centre.</p></div>
+  <div><h2>Patents</h2><p class="note">Granted US patents, assigned to British Telecommunications plc.</p></div>
   <div class="grid2" id="pats"></div>
 </div></section>
 
@@ -182,7 +177,7 @@ footer small{display:block;margin-top:36px;color:#c9d4ff;font-size:13px}
 </div></section>
 
 <section class="band" id="esteem"><div class="wrap head">
-  <div><h2>Esteem and recognition</h2></div>
+  <div><h2>Service and recognition</h2></div>
   <div class="grid2">
     <div>
       <dl id="esteemList"></dl>
@@ -243,19 +238,9 @@ const pubs=[
 ];
 document.getElementById('pubs').innerHTML=pubs.map(([y,a,t,v])=>`<li><span class="yr">${y}</span><div><div class="t">${esc(t)}</div><div>${me(a)}</div><div class="v">${esc(v)}</div></div></li>`).join('');
 
-const grants=[
- ['PwC Advanced Engineering and Research Centre','Co-Investigator and Workstream Lead, Financial Crime','Jan 2023 – Jan 2026','Invest NI, £3.3m total'],
- ['Slipping Through the Net: An AI-Assisted Analysis of How High-Risk Clients Negotiate Anti-Money Laundering Checks','Co-Investigator','Sep 2024 – Jan 2026','ESRC NINE DTP, £105k'],
- ['AI-Driven Optimisation for Energy-Efficient Smart Buildings','Co-Investigator','Sep 2025 – Jan 2026','Funded PhD studentship with industry partner LoweConex'],
- ['Innovation Boost FUSION Project','Principal Investigator','Jul 2021 – Dec 2022','InterTradeIreland, with RW Pierce Ireland Ltd (£29k academic award; €33k company award)']
-];
-document.getElementById('grants').innerHTML=grants.map(([t,r,w,f])=>`<div class="panel item"><h3>${esc(t)}</h3><div class="meta"><b>${esc(r)}</b><span class="when">${esc(w)}</span></div><p>${esc(f)}</p></div>`).join('');
-
 const phd=[
  ['Muhammad Asim Ali','Explainable and Transparent Imbalanced Learning','Completed 2026',0],
- ['Kevin Nolan','Predicting Chaos with Machine Learning (working title)','Ongoing',1],
- ['Tonny Rutayisire','Human Mobility Modelling with Integrative Learning for Intelligent Transport Systems','Supervised to Jan 2026',0],
- ['Vishnuvardhan Veerappan','AI-Driven Optimisation for Energy-Efficient Smart Buildings','Supervised to Jan 2026',0]
+ ['Kevin Nolan','Predicting Chaos with Machine Learning (working title)','Ongoing',1]
 ];
 document.getElementById('phd').innerHTML=phd.map(([n,t,s,on])=>`<tr><td data-l="Student">${esc(n)}</td><td data-l="Thesis">${esc(t)}</td><td data-l="Status"><span class="st${on?' on':''}">${esc(s)}</span></td></tr>`).join('');
 
